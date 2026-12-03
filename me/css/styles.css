@@ -63,3 +63,354 @@ nav li a {
     padding: 0.5em 2em;
     text-decoration: none;
 }
+
+
+
+
+
+
+
+
+
+/* Style rules for main content */
+main {
+    padding: 2%;
+    font-family: 'Lora', serif;
+}
+
+}
+
+main p {
+    font-size: 1.25em;
+}
+
+main h3 {
+    padding-top: 2%;
+}
+
+main ul {
+    list-style-type: square;
+}
+
+.link {
+    color: #4d3319;
+    text-decoration: none;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.action {
+    font-size: 1.75em;
+    font-weight: bold;
+    text-align: center;
+}
+.round {
+  border-radius: 6px;
+}
+aside {
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: bold;
+  text-shadow: 4px 4px 10px #c5a687;
+}
+
+figure {
+  border: 4px solid #2a1f14;
+  box-shadow: 6px 6px 10px #c5a687;
+  max-width: 400px;
+  margin: 2% auto;
+}
+
+figcaption {
+  padding: 2%;
+  border-top: 4px solid #2a1f14;
+}
+
+#info ul {
+  margin-left: 10%;
+}
+
+#contact {
+    text-align: center;
+}
+.tel-link {
+   background-color: #2a1f14;
+   padding: 2%;
+   width: 80%;
+   margin: 0 auto;
+}
+.tel-link a {
+  color: #f6eee4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+/* Style rules for main content */
+
+main {
+
+padding: 2%;
+
+background-color: #e5e9fc;
+
+overflow: auto;
+
+font-family: Verdana, Arial, sans-serif;
+
+
+}
+
+main p {
+
+font-size: 1.25em;
+
+}
+
+.action {
+
+font-size: 1.75em;
+
+color: #373684;
+
+font-weight: bold;
+
+}
+
+#piano, #guitar, #violin {
+
+width: 29%;
+
+float: left;
+
+margin: 0 2%;
+
+}
+
+#info {
+
+clear: left;
+
+background-color: #c0caf7;
+
+padding: 1% 2%;
+
+}
+
+#contact {
+
+text-align: center;
+
+}
+
+#contact a {
+
+color: #4645a8;
+
+text-decoration: none;
+
+font-weight: bold;
+
+}
+
+.map {
+
+border: 5px solid #373684;
+
+}
+/* Style rules for contact form content */
+
+form {
+  
+  width: auto;
+  
+}
+
+.form-grid {
+  
+  display: grid;
+  
+  grid-template-columns: auto auto;
+
+  grid-gap: 20px;
+  
+}
+
+.btn {
+  grid-column: 1 / span 2;
+}
+ 
+
+/* Style rules for footer content */
+
+footer {
+
+text-align: center;
+
+font-size: 0.65em;
+
+clear: left;
+
+}
+
+footer a {
+
+color: #228B22;
+
+text-decoration: none;
+
+}
+
+ /* Style rules for the table */
+table { 
+    border: 1px solid #2a1f14;
+  border-collapse: collapse;
+  margin: 0 auto;
+  /*background-color:#2a1f14;*/
+}
+caption {
+  font-size: 1.5em;
+  font-weight: bold;
+  padding: 1%;
+}
+th,td {
+  border: 1px solid #2a1f14;
+  padding: 1%;
+}
+th{
+  background-color: #2a1f14;
+  color: #ffffff;
+  font-size: 1.15em;
+}
+tr:nth-child(odd) {
+  background-color: #deccba;
+}
+/* Style rules for the mobile */
+.tab-desk {
+  
+  display: none;
+  
+}
+.mobile h1 {
+  font-family: 'Emblema One', cursive;
+}
+
+.mobile h3 {
+    font-family: 'Lora', serif;
+}
+
+
+.mobile h1, .mobile h3 {
+
+  
+padding: 2%;
+  
+text-align: center;
+  
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 620px), print {
+   
+}
+/* Media Query for Large Desktop Viewports */
+@media screen and (min-width: 1921px) {
+    body {
+  background: linear-gradient(#f6eee4, #78593a);
+}
+  .grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+aside {
+  grid-column: 1 / span 4;
+  font-size: 3em;
+}
+
+
+#wrapper {
+  width: 1920px;
+  margin: 0 auto;
+}
+
+main {
+  background-color: #f6eee4;
+
+}
+  
+/* Media Query for Print */
+@media print {body {
+  background-color: white;
+  color: black;
+}
+
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1000px), print {
+}
+  nav li a:hover {
+  opacity: 0.5;
+}
+ .grid {
+    grid-template-columns: auto auto auto;
+    grid-gap: 30px;
+}
+aside {
+  grid-column: 1 / span 3;
+  font-size: 2em;
+}
+
+
+
+
+
+
+ /* Desktop Viewport: Style rules for main content */
+#info ul {
+    margin-left: 5%;
+
+
+}
+/* Desktop Viewport: Style rules for nav area */
+nav li {
+    font-size: 1.5em;
+}
+
+nav li a {
+    padding: 0.5em 1.5em;
+}
+
+nav li a:hover {
+    color: #2a1f14;
+    background-color: #f6eee4;
+}
+
+  
+/* Tablet Viewport: Show tab-desk class, hide mobile class */
+    .tab-desk {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+
+    /* Tablet Viewport: Style rules for nav area */
+    nav li {
+  border-top: none;
+  display: inline-block;
+  font-size: 1.25em;
+}
+
+nav li a {
+  padding: 0.5em;
+}
+.grid {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-gap: 10px;
+}
+
+aside {
+    grid-column: 1 / span 2;
+}
