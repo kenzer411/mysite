@@ -30,7 +30,7 @@ font-size: 3em;
 
 color: #e0218a;
 
-    background-color: #ffffcb;
+    background-color: #fbaaca;
 
 }
 
@@ -43,7 +43,7 @@ font-style: italic;
 /* Style rules for navigation area */
 
 nav {
-    background-color: #ffffcb;
+    background-color: #fbaaca;
 }
 
 nav ul {
@@ -199,7 +199,7 @@ main {
 
 padding: 2%;
 
-background-color: #ffffcb;
+background-color: #fbaaca;
 
 overflow: auto;
 
@@ -227,7 +227,7 @@ font-weight: bold;
 
 clear: left;
 
-background-color: #ffffcb;
+background-color: #fbaaca;
 
 padding: 1% 2%;
 
