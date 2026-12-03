@@ -143,16 +143,15 @@ figcaption {
 .container {
     display: flex;
     flex-direction: row;
-    align-items: stretch;
+    align-items: center;
     justify-content: center;
     gap: 30px;
     width: 90%;
-    margin: 30px auto;
+    margin: 20px auto;
 }
 
 .box {
-    width: 50%;
-    min-height: 350px;
+    width: 45%;
     height: auto;
     border: 2px #562481;
     padding: 15px;
@@ -164,6 +163,8 @@ figcaption {
     width: auto;
     height: auto;
     max-width: 100%;
+    max-height: 50vh;
+    object-fit: contain;
     display: block;
     margin: 0 auto;
 }
