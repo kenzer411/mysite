@@ -35,7 +35,7 @@ color: #ff46a2;
 header h1 {
 
 font-style: italic;
-
+  font-family: Georgia, serif;
 }
 
 /* Style rules for navigation area */
@@ -53,23 +53,16 @@ nav ul {
 nav li {
     display: inline-block;
     font-size: 1.5em;
-    font-family: Geneva, Arial, sans-serif;
+    font-family: Georgia, Arial, sans-serif;
     font-weight: bold;
 }
 
 nav li a {
     display: block;
-    color: #228B22;
+    color: #ff69b4;
     padding: 0.5em 2em;
     text-decoration: none;
 }
-
-
-
-
-
-
-
 
 
 /* Style rules for main content */
@@ -152,13 +145,11 @@ main {
 
 padding: 2%;
 
-background-color: #e5e9fc;
+background-color: #ffa5db;
 
 overflow: auto;
 
-font-family: Verdana, Arial, sans-serif;
-
-
+font-family: Georgia, "Times New Roman", Times, serif;
 }
 
 main p {
@@ -255,7 +246,7 @@ clear: left;
 
 footer a {
 
-color: #228B22;
+color: #000000;
 
 text-decoration: none;
 
@@ -316,7 +307,7 @@ text-align: center;
 /* Media Query for Large Desktop Viewports */
 @media screen and (min-width: 1921px) {
     body {
-  background: linear-gradient(#f6eee4, #78593a);
+  background: linear-gradient(#FFFFFF, #78593a);
 }
   .grid {
   grid-template-columns: repeat(4, 1fr);
@@ -333,7 +324,7 @@ aside {
 }
 
 main {
-  background-color: #f6eee4;
+  background-color: #FFFFFF;
 
 }
   
