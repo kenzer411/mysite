@@ -215,15 +215,6 @@ font-weight: bold;
 
 }
 
-#piano, #guitar, #violin {
-
-width: 29%;
-
-float: left;
-
-margin: 0 2%;
-
-}
 
 #info {
 
@@ -251,33 +242,7 @@ font-weight: bold;
 
 }
 
-.map {
 
-border: 5px solid #373684;
-
-}
-/* Style rules for contact form content */
-
-form {
-  
-  width: auto;
-  
-}
-
-.form-grid {
-  
-  display: grid;
-  
-  grid-template-columns: auto auto;
-
-  grid-gap: 20px;
-  
-}
-
-.btn {
-  grid-column: 1 / span 2;
-}
- 
 
 /* Style rules for footer content */
 
@@ -299,156 +264,9 @@ text-decoration: none;
 
 }
 
- /* Style rules for the table */
-table { 
-    border: 1px solid #2a1f14;
-  border-collapse: collapse;
-  margin: 0 auto;
-  /*background-color:#2a1f14;*/
-}
-caption {
-  font-size: 1.5em;
-  font-weight: bold;
-  padding: 1%;
-}
-th,td {
-  border: 1px solid #2a1f14;
-  padding: 1%;
-}
-th{
-  background-color: #2a1f14;
-  color: #ffffff;
-  font-size: 1.15em;
-}
-tr:nth-child(odd) {
-  background-color: #deccba;
-}
-/* Style rules for the mobile */
-.tab-desk {
-  
-  display: none;
-  
-}
-.mobile h1 {
-  font-family: 'Emblema One', cursive;
-}
-
-.mobile h3 {
-    font-family: 'Lora', serif;
-}
-
-
-.mobile h1, .mobile h3 {
-
-  
-padding: 2%;
-  
-text-align: center;
-  
-}
-
-/* Media Query for Tablet Viewport */
-@media screen and (min-width: 620px), print {
-   
-}
-/* Media Query for Large Desktop Viewports */
-@media screen and (min-width: 1921px) {
-    body {
-  background: linear-gradient(#FFFFFF, #78593a);
-}
-  .grid {
-  grid-template-columns: repeat(4, 1fr);
-}
-aside {
-  grid-column: 1 / span 4;
-  font-size: 3em;
-}
-
-
-#wrapper {
-  width: 1920px;
-  margin: 0 auto;
-}
-
-main {
-  background-color: #FFFFFF;
-
-}
-  
-/* Media Query for Print */
-@media print {body {
-  background-color: white;
-  color: black;
-}
-
-}
-
-/* Media Query for Desktop Viewport */
-@media screen and (min-width: 1000px), print {
-}
-  nav li a:hover {
-  opacity: 0.5;
-}
- .grid {
-    grid-template-columns: auto auto auto;
-    grid-gap: 30px;
-}
-aside {
-  grid-column: 1 / span 3;
-  font-size: 2em;
-}
 
 
 
 
 
 
- /* Desktop Viewport: Style rules for main content */
-#info ul {
-    margin-left: 5%;
-
-
-}
-/* Desktop Viewport: Style rules for nav area */
-nav li {
-    font-size: 1.5em;
-}
-
-nav li a {
-    padding: 0.5em 1.5em;
-}
-
-nav li a:hover {
-    color: #2a1f14;
-    background-color: #f6eee4;
-}
-
-  
-/* Tablet Viewport: Show tab-desk class, hide mobile class */
-    .tab-desk {
-        display: block;
-    }
-
-    .mobile {
-        display: none;
-    }
-
-    /* Tablet Viewport: Style rules for nav area */
-    nav li {
-  border-top: none;
-  display: inline-block;
-  font-size: 1.25em;
-}
-
-nav li a {
-  padding: 0.5em;
-}
-.grid {
-    display: grid;
-    grid-template-columns: auto auto;
-    grid-gap: 10px;
-}
-
-aside {
-    grid-column: 1 / span 2;
-}
