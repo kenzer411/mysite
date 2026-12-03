@@ -59,7 +59,7 @@ nav li {
 
 nav li a {
     display: block;
-    color: #c72eec;
+    color: #562481;
     padding: 0.5em 2em;
     text-decoration: none;
 }
@@ -154,10 +154,10 @@ figcaption {
     width: 50%;
     min-height: 350px;
     height: auto;
-    border: 2px solid purple;
+    border: 2px #562481;
     padding: 15px;
     box-sizing: border-box;
-    color: purple;
+    color: #562481;
 }
 
 .box img {
