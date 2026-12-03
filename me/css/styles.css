@@ -182,7 +182,30 @@ figcaption {
     line-height: 1.6;
 }
 
+.container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 30px;
+    width: 100%;
+}
 
+.box:first-child {
+    width: 300px;
+    text-align: center;
+}
+
+.box:first-child img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.box:last-child {
+    flex: 1;
+    color: purple;
+    padding: 10px;
+}
 
 
 
