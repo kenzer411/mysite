@@ -18,7 +18,12 @@ max-width: 100%;
 
 display: block;}
 
- 
+.picture-row img {
+    width: 30%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
 
 /* Style rules for header content */
 
@@ -244,12 +249,7 @@ font-weight: bold;
     margin: 20px auto;
 }
 
-.picture-row img {
-    width: 30%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 8px;
-}
+
 
 /* Style rules for footer content */
 
