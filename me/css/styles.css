@@ -120,8 +120,9 @@ text-align:center;
 /* Style rules for main content */
 main {
     padding: 2%;
-    font-family: 'Lora', serif;
+    font-family: Georgia, "Times New Roman", Times, serif;
     background-color: #ffffff;
+    overflow: auto;
 }
 
 
@@ -191,16 +192,6 @@ figcaption {
 }
 
 
-main {
-
-padding: 2%;
-
-background-color: #ffffff;
-
-overflow: auto;
-
-font-family: Georgia, "Times New Roman", Times, serif;
-}
 
 main p {
 
