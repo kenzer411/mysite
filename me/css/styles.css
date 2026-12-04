@@ -33,7 +33,7 @@ display: block;}
 }
 
 .picture-row img:nth-child(1) {
-    object-position: center 30%;
+    object-position: center top;
 }
 
 .picture-row img:nth-child(2) {
@@ -41,7 +41,7 @@ display: block;}
 }
 
 .picture-row img:nth-child(3) {
-    object-position: center 70%;
+    object-position: center top;
 }
 
 
