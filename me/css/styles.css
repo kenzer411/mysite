@@ -29,7 +29,24 @@ display: block;}
     justify-content: center;
     gap: 20px;
     margin: 20px auto;
+
 }
+
+.picture-row img:nth-child(1) {
+    object-position: center 30%;
+}
+
+.picture-row img:nth-child(2) {
+    object-position: center center;
+}
+
+.picture-row img:nth-child(3) {
+    object-position: center 30%;
+}
+
+
+
+
 /* Style rules for header content */
 
 header {
