@@ -50,7 +50,7 @@ color: #e0218a;
 
 }
 
-header h1,h2,h3,h4,h5,h6 {
+header h1 {
 
 font-style: italic;
   font-family: Georgia, serif;
@@ -147,9 +147,13 @@ main p {
     line-height:2;
 }
 
-main h3 {
-    padding-top: 2%;
+main header h1,h2,h3,h4,h5,h6 {
+
+font-style: italic;
+  font-family: Georgia, serif;
+       font-weight: bold;
 }
+
 
 main ul {
     list-style-type: square;
