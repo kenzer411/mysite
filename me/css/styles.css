@@ -31,9 +31,9 @@ display: block;}
     margin: 20px auto;
 
 }
-.column img {
+.column-img {
     width: 200px;
-    height: 200px;
+    height: 175px;
     object-fit: cover;
     margin-top: 15px;
 }
