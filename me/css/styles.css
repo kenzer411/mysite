@@ -24,7 +24,12 @@ display: block;}
     object-fit: cover;
     border-radius: 8px;
 }
-
+.picture-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px auto;
+}
 /* Style rules for header content */
 
 header {
