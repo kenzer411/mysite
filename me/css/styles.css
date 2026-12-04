@@ -115,6 +115,7 @@ nav li a {
     object-fit: contain;
     display: block;
     margin: 0 auto;
+    border: 5px solid #fbaaca;
 }
 
 .box:first-child {
