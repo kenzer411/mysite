@@ -30,7 +30,7 @@ font-size: 3em;
 
 color: #e0218a;
 
-    background-color: #fbaaca;
+    background-color: #ffffff;
 
 }
 
@@ -43,7 +43,7 @@ font-style: italic;
 /* Style rules for navigation area */
 
 nav {
-    background-color: #e0218a;
+    background-color: #fbaaca;
 }
 
 nav ul {
@@ -71,7 +71,7 @@ nav li a {
 main {
     padding: 2%;
     font-family: 'Lora', serif;
-    background-color: #ffffcb;
+    background-color: #ffffff;
 }
 
 
@@ -129,7 +129,7 @@ figcaption {
     text-align: center;
 }
 .tel-link {
-   background-color: #ffffcb;
+   background-color: #ffffff;
    padding: 2%;
    width: 80%;
    margin: 0 auto;
