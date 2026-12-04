@@ -32,17 +32,6 @@ display: block;}
 
 }
 
-.picture-row img:nth-child(1) {
-    object-position: center top;
-}
-
-.picture-row img:nth-child(2) {
-    object-position: center center;
-}
-
-.picture-row img:nth-child(3) {
-    object-position: center top;
-}
 
 
 
@@ -293,6 +282,17 @@ text-decoration: none;
 
 }
 
+.picture-row img:nth-child(1) {
+    object-position: center 75%;
+}
+
+.picture-row img:nth-child(2) {
+    object-position: center center;
+}
+
+.picture-row img:nth-child(3) {
+    object-position: center 45%;
+}
 
 
 
