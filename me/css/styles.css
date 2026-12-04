@@ -20,7 +20,7 @@ display: block;}
 
 .picture-row img {
     width: 30%;
-    height: 220px;
+    height: 260px;
     object-fit: cover;
     border-radius: 8px;
 }
