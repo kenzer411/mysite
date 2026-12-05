@@ -308,6 +308,29 @@ resume {
 .resume p {
     line-height: 1.6;
 }
+/* Style rules for my photos page content */
+
+.photos-container {
+    width: 85%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: center;
+}
+
+.photo img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
 
 /* Style rules for about me content */
 .picture-row {
