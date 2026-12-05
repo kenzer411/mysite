@@ -305,7 +305,7 @@ font-weight: bold;
 
 .resume-info h3 {
     margin-top: 0;
-    color: #b34b82;
+       color: #562481;
 }
 
 .resume-info p {
@@ -314,7 +314,8 @@ font-weight: bold;
 }
 
 .resume h2 {
-    background-color: pink;
+    background-color: #fbaaca;
+       color: #562481;
     padding: 10px;
     margin-top: 25px;
 }
