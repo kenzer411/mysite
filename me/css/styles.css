@@ -309,38 +309,6 @@ resume {
 .resume p {
     line-height: 1.6;
 }
-/* Style rules for my photos page content */
-
-.photos-container {
-    width: 85%;
-    margin: 30px auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    text-align: center;
-    justify-items: center;
-}
-
-.photo {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-.photo img {
-    width: 250px;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.photo p {
-    font-size: 18px;
-    margin-top: 12px;
-    text-align: center;
-    max-width: 300px;
-}
 
 
 
@@ -384,6 +352,40 @@ text-decoration: none;
 
 .picture-row img:nth-child(3) {
     object-position: center 45%;
+}
+/* Style rules for my photos page */
+
+.photos-container {
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+    justify-items: center;
+}
+
+.photos-container .photo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.photos-container .photo img {
+    display: block;
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.photos-container .photo p {
+    width: 100%;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 18px;
 }
 
 
