@@ -272,6 +272,41 @@ text-decoration: none;
 font-weight: bold;
 
 }
+/* Style rules for resume content */
+
+resume {
+    width: 85%;
+    margin: 30px auto;
+}
+
+.resume h2 {
+    background-color: #f2d98d;
+    padding: 10px;
+    margin-top: 25px;
+}
+
+.resume-row {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    padding: 15px;
+}
+
+.resume-date {
+    width: 25%;
+    font-weight: bold;
+}
+
+.resume-info {
+    width: 75%;
+}
+
+.resume-info h3 {
+    margin-top: 0;
+}
+
+.resume p {
+    line-height: 1.6;
+}
 
 /* Style rules for about me content */
 .picture-row {
