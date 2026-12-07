@@ -329,6 +329,10 @@ h3 {
     color: #562481;
 }
 
+p {
+    text-align: center;
+}
+
 /* Style rules for about me content */
 .picture-row {
     display: flex;
