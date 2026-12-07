@@ -301,6 +301,9 @@ font-weight: bold;
     margin-top: 10px;
 }
 
+h3 {
+    color: #562481;
+}
 
 /* Style rules for about me content */
 .picture-row {
