@@ -307,6 +307,7 @@ font-weight: bold;
 
 .resume-info p {
     margin-top: 5px;
+    text-align: center;
 }
 
 .resume-date p:first-child {
