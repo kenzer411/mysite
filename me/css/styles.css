@@ -274,31 +274,54 @@ text-decoration: none;
 font-weight: bold;
 
 }
-/* Style rules for resume content */
 
-.work-experience {
+/* Style rules for Resume */
+
+.resume {
+    width: 85%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.resume h2 {
+    text-align: center;
+    color: #c52d80;
+    font-style: italic;
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+.resume-row {
     display: grid;
-    grid-template-columns: 220px 1fr;
-    column-gap: 25px;
-    row-gap: 25px;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+    margin-bottom: 30px;
     align-items: start;
 }
 
-.job-date {
-    text-align: left;
+.resume-info h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #c52d80;
 }
 
-.job-details {
-    text-align: left;
+.resume-info p {
+    margin-top: 5px;
 }
 
-.job-details h3 {
-    text-align: center;
+.resume-date p:first-child {
     margin-top: 0;
 }
 
-.job-details ul {
-    margin-top: 10px;
+.resume-date ul,
+.resume-info ul {
+    padding-left: 20px;
+}
+
+.resume-date li,
+.resume-info li {
+    margin-bottom: 10px;
+    line-height: 1.5;
 }
 
 h3 {
